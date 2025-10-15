@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembuat Cerita Interaktif - Dwi,Imam,Septian,Ersa,Frida.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pembuat Cerita Interaktif</h1>
+        <button id="darkModeBtn">🌙 Mode Gelap</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Beranda</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="konten">
+            <h2>Buat Cerita Pilihanmu!</h2>
+            <p>Selamat datang di website pembuat cerita interaktif.  
+            Di sini kamu bisa mempelajari bagaimana supaya kamu bisa membuat cerita Interaktif sendiri.</p>
+        </section>
+
+        <section class="konten">
+            <h2>Contoh Cerita Interaktif</h2>
+            <div id="cerita">
+                <p id="teksCerita">Kamu berjalan di hutan yang gelap. Suara angin berdesir lembut di telingamu...</p>
+                <div class="pilihan">
+                    <button onclick="pilih(1)">Terus berjalan</button>
+                    <button onclick="pilih(2)">Berhenti dan mendengarkan</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Web Cerita Interaktif</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
